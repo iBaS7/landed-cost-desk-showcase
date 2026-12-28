@@ -7,6 +7,7 @@
 <p align="center">
 <a href="https://landedcostdesk9168.pinet.com"><b>Open the app</b></a> (<code>landedcostdesk9168.pinet.com</code> in Pi Browser) &nbsp;·&nbsp;
 <a href="https://youtu.be/Yt3dleWNrEg"><b>Watch the demo</b></a> (2:57) &nbsp;·&nbsp;
+<a href="https://www.youtube.com/shorts/ga2l2FRV3LU"><b>15-second Short</b></a> &nbsp;·&nbsp;
 <a href="#türkçe">Türkçe</a>
 </p>
 
